@@ -10,6 +10,7 @@ Make sure to include the capital letters.
 
 Alternatively use this:
 
+pacman -Sy gptfdisk
 pacman -Sy git
 git clone https://github.com/Perz-Web/Artix-installer-script.git
 cd Artix-installer-script
